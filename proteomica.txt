@@ -1,0 +1,124 @@
+Protein databases
+UniProt 
+    - It is the most complete and widely used resource for the search for proteins and their molecular, clinical and evolutionary characteristics. 
+
+    - Has more than 25k proteoms ranging from yeast to animals
+    - UniRef -> Protein reference sets to reduce redundancy
+    - UniParc -> Protein sequence file including knows
+
+Human Protein Atlas (HPA)
+    - Has a lot of histological information: the location, abundance and expression og human proteins in different tissues, organs and cells. 
+    - Use: Fundamental in protein expression studies in different biological/medical contexts.
+    - Sections of different parts.
+    - Gives location of where the protein is found in the human body, and in which types of cell.
+
+The information of this proteins, such as structure and composition is fundamental for developing new drugs
+
+Bioinformatic Tools
+Mass spectrometry data analysis:
+    - Spot removed from gel
+    - Fragmented using trypsin
+    - Spectrum of fragments
+
+Mascot
+    - Gives a list of possible proteins given an spectre in different animals
+
+EnrichNet
+    - Studies p2p (protein to protein) interactions (PPI)
+String
+    - Studies p2p (protein to protein) interactions 
+    - Each vertex is a protein and each link is a connection given between 2 vertex, the color of this link gives information about the connection.
+
+AI in Proteomics 
+
+AlphaFold
+    - Predicts protein structures with precision
+    - Improved a lot the development of drugs thanks to the easiness to sketch accurately enough a protein
+    - This first protein estimation is usually very similar to the real protein
+
+AI for Multi-Omic integration in Proteomics
+    - New biomarker information
+    - Helps unify proteomic data with the other omic sciences
+
+Machine Learning used to discover biomarkers
+    - Proteomic clock developped with this ML model
+    - It estimates with 204 proteins to predict the chronologici age with high precission
+    - An accelerated proteomic age is related with several diseases
+
+FANTASIA 
+    - Predicts the function of a non characterized protein in the "dark proteome"
+    - According to the sequence of the protein it infers the function of the protein
+
+
+
+__________ Tema 19 __________
+P2P interactions
+
+Importance:
+    - The majority of the proteins operate in harmony with other prtteins in complex networks.
+    - There have been multiple approaches to studying this interactions. 
+    - It's important to know this relations because, interacting proteins have related functions
+
+Protein interactions:
+    - Alter the kinetic properties of enzumes. This properties control the metobolic 
+    - Allow for substrate channeling by moving substrate between or among subunits
+    - ...
+
+Types of interactions
+    - Stable or transient
+        · Stable: Proteins that interact for a long time, taking part of permanent complexes as subunits. This complexes can be:
+            - identical: homo-oligomer complexes (Cytochrome c)
+            - different: hetero-oligomer complexes (ATPase)
+        · Transient: Produces some specific effect in a short time. It happens with most of the proteins involved in biochemical cascades.
+        Lasts miliseconds usually
+    - Strong or weak
+        · Strong: 
+
+        · Weak:
+
+
+Yeast two-hybrid system (Y2H):
+    - A transcription factor is split into 2 separate fragments, called the binding domain (BD) and activating domain (AD) and each one is bound to different protein X and Y
+    - If those X and Y interact, they get fused again, meaning the protein X and Y interacted between them. This method uses yeast.
+    - There's another method using mammal cells instead of yeast.
+
+Co-immunoprecipitation:
+    - The protein of interest is isolated with a specific antibody. The antiboy is going to bind to 1 protein, then we add beeds, which bind to the antibody.
+    Which then precipitate. When analysing the results, we are not interest on the protein which we designed the antibodies for, but for the other ones that appear
+    in the precipitation, meaning those proteins interact between them
+
+Pull-down assays:
+    - With a tag, we can obtain similar proteins attached to it, which will have a similar function.
+
+Crosslinking Protein Interaction Analysis
+    - Useful for the study of transient interactions. 
+    - Since this interactions ocurr so fast (ms), we use cosslinkers to mantain this interaction over time, i.e., transform a transient
+    interaction into an stable one.
+
+Label transfer
+    - Label a protein with a label, which releases fluorescense, detencting weak or transient interaction that are diffiicult to detect.
+
+Far-Western Blot Analysis
+    - Instead of using antibodies we use a known protein to bind to an unknown protein, instead of antibodies
+
+In vivo
+In vitro
+
+P2P interaction networks:
+    - This networks are interlinked
+
+PPI interactomes
+    - Signed networks are expressed by labeling the interaction, links indicate based on color if a protein activates (blue) or deactivates
+    (red) another protein
+
+Interactomes
+    - It refers to the whole set of molecular interactions in a particular vell. The term specifically refers to physical interactions among molecules.
+
+----------- TOOLS -----------
+Databases:
+    - String
+    - iRefWeb
+    - EnrichNet
+
+Software:
+    - AlphaFold (multimer (Fine tuned)/ 3 (last model))
